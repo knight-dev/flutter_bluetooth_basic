@@ -10,5 +10,3 @@ local.properties
 build/
 .idea/
 local.properties
-config.bat
-node_modules
